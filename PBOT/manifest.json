@@ -3,9 +3,9 @@
   "id": "PBOT",
   "name": "PBOT",
   "author": "Auros",
-  "version": "1.0.6",
+  "version": "1.0.6+modpack.1",
   "description": "Displays the player's personal best score (%) at the time of their current play.",
-  "gameVersion": "1.46.0",
+  "gameVersion": "1.47.0",
   "dependsOn": {
     "BSIPA": "^4.3.5",
     "SiraUtil": "^3.4.1",
